@@ -1,0 +1,143 @@
+$date
+	Sat May 23 23:19:38 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_serial_experiment $end
+$var wire 8 ! output_data [7:0] $end
+$var reg 1 " clk $end
+$var reg 1 # in $end
+$var reg 1 $ rst_n $end
+$scope module FSM1 $end
+$var wire 1 " clk $end
+$var wire 1 # in $end
+$var wire 1 $ rst_n $end
+$var reg 4 % cnt [3:0] $end
+$var reg 3 & next_state [2:0] $end
+$var reg 8 ' output_data [7:0] $end
+$var reg 3 ( state [2:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 (
+bx '
+b0 &
+b0 %
+0$
+1#
+0"
+bx !
+$end
+#10000
+b0 !
+b0 '
+1"
+#20000
+0"
+#30000
+1"
+#40000
+0"
+1$
+#50000
+1"
+#60000
+0"
+#70000
+1"
+#80000
+b1 &
+0"
+0#
+#90000
+b10 &
+b1 (
+1"
+#100000
+0"
+1#
+#110000
+b10 (
+b1 %
+1"
+#120000
+0"
+0#
+#130000
+b10 %
+1"
+#140000
+0"
+#150000
+b11 %
+1"
+#160000
+0"
+#170000
+b100 %
+1"
+#180000
+0"
+#190000
+b101 %
+1"
+#200000
+0"
+#210000
+b110 %
+1"
+#220000
+0"
+#230000
+b111 %
+1"
+#240000
+0"
+#250000
+b100 &
+b1000 %
+1"
+#260000
+b11 &
+0"
+1#
+#270000
+b0 &
+b11 (
+b0 %
+b10000000 !
+b10000000 '
+1"
+#280000
+b100 &
+0"
+0#
+#290000
+b100 (
+1"
+#300000
+0"
+#310000
+b0 !
+b0 '
+1"
+#320000
+0"
+#330000
+1"
+#340000
+0"
+#350000
+1"
+#360000
+0"
+#370000
+1"
+#380000
+0"
